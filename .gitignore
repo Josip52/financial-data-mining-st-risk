@@ -1,0 +1,19 @@
+# cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# editor
+.vscode/
+.claude/
+
+# raw data, do not upload
+data/raw/
+
+# very large processed matrices, optional to exclude
+data/processed/feature_matrix_X.csv
+data/processed/feature_matrix_X.npz
+data/processed/feature_matrix_X_with_finbert.npz
+
+# very large intermediate candidate table
+outputs/results/stage6_case_candidates.csv
