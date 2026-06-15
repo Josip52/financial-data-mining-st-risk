@@ -1,0 +1,8 @@
+﻿check_item,status,detail,checked_at
+cleaned_modeling_panel.csv,pass,C:\Users\jiang\Desktop\金融数据挖掘 期末作业\data\processed\cleaned_modeling_panel.csv,2026-06-14 17:26:41
+feature_matrix_X.npz,pass,C:\Users\jiang\Desktop\金融数据挖掘 期末作业\data\processed\feature_matrix_X.npz,2026-06-14 17:26:41
+feature_labels_y.csv,pass,C:\Users\jiang\Desktop\金融数据挖掘 期末作业\data\processed\feature_labels_y.csv,2026-06-14 17:26:41
+feature_names.csv,pass,C:\Users\jiang\Desktop\金融数据挖掘 期末作业\data\processed\feature_names.csv,2026-06-14 17:26:41
+transformers_importable,pass,required for real FinBERT,2026-06-14 17:26:41
+torch_importable,pass,required for real FinBERT,2026-06-14 17:26:41
+finbert_model_loaded,pass,yiyanghkust/finbert-tone-chinese,2026-06-14 17:26:41

@@ -1,0 +1,41 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20260612150707
+用户名: DINGXUANJIANG\jiang
+RunAs 用户: DINGXUANJIANG\jiang
+配置名称: 
+计算机: DINGXUANJIANG (Microsoft Windows NT 10.0.26200.0)
+主机应用程序: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+进程 ID: 13136
+PSVersion: 5.1.26100.8655
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8655
+BuildVersion: 10.0.26100.8655
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+已启动脚本，输出文件为 .\outputs\logs\stage4_full_run_20260612_150707.log
+PS C:\Users\jiang\Desktop\金融数据挖掘 期末作业> D:/Anaconda3/python.exe -m py_compile code/10_data_cleaning_and_sample.py code/11_feature_engineering.py code/12_model_training.py code/13_model_evaluation.py
+
+PS C:\Users\jiang\Desktop\金融数据挖掘 期末作业> D:/Anaconda3/python.exe code/11_feature_engineering.py --max-features 1000 --max-text-chars 30000 --text-workers 16
+
+PS C:\Users\jiang\Desktop\金融数据挖掘 期末作业> 1Stop-Process -Id 6640
+1Stop-Process : 无法将“1Stop-Process”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后再试一次。
+所在位置 行:1 字符: 1
++ 1Stop-Process -Id 6640
++ ~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (1Stop-Process:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+1Stop-Process : 无法将“1Stop-Process”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查
+名称的拼写，如果包括路径，请确保路径正确，然后再试一次。
+所在位置 行:1 字符: 1
++ 1Stop-Process -Id 6640
++ ~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (1Stop-Process:String) [], CommandNotFoundExceptio
+   n
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\jiang\Desktop\金融数据挖掘 期末作业> D:/Anaconda3/python.exe code/11_feature_engineering.py --max-features 500 --max-text-chars 8000 --text-workers 8
+

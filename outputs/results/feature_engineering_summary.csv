@@ -1,0 +1,4 @@
+﻿feature_group,n_features,mean_missing_rate
+financial,16,0.07667685730047812
+risk_dict,19,0.0
+tfidf,300,0.0

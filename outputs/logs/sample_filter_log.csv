@@ -1,0 +1,4 @@
+﻿run_time,step,rows_before,rows_after,rows_removed,note
+2026-06-12 14:33:03,load_base_modeling_dataset,0,32628,-32628,C:\Users\jiang\Desktop\金融数据挖掘 期末作业\data\processed\modeling_dataset_base.csv
+2026-06-12 14:33:03,exclude_financial_companies,32628,32628,0,used stock_universe_clean.is_financial_name_rule
+2026-06-12 14:33:04,match_annual_report_text_by_stock_code_feature_year,32628,32628,0,matched_rows=21133; unmatched_rows=11495

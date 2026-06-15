@@ -1,0 +1,14 @@
+﻿check_name,actual,expected,status
+model_universe_companies,5438,5438,pass
+merged_status_rows,10876,10876,pass
+merged_status_companies,5438,5438,pass
+duplicate_status_pairs,0,0,pass
+failed_status_rows,0,0,pass
+missing_status_rows,0,0,pass
+annual_rows,33509,,info
+annual_companies,5287,,info
+annual_duplicate_stock_year,0,0,pass
+risk_rows,1638,,info
+risk_companies,312,,info
+risk_duplicate_key_rows,0,0,pass
+cninfo_code_mismatch_companies,247,,info

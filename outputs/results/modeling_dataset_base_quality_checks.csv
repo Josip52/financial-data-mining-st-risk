@@ -1,0 +1,106 @@
+﻿check_name,field,actual,expected,status,details
+modeling_rows,,32628.0,32628,pass,
+duplicate_stock_label_year,,0.0,0,pass,
+positive_negative_by_year,is_st,33.0,,info,label_year=2019; positive=33; negative=5405; total=5438
+positive_negative_by_year,is_st,72.0,,info,label_year=2020; positive=72; negative=5366; total=5438
+positive_negative_by_year,is_st,128.0,,info,label_year=2021; positive=128; negative=5310; total=5438
+positive_negative_by_year,is_st,144.0,,info,label_year=2022; positive=144; negative=5294; total=5438
+positive_negative_by_year,is_st,130.0,,info,label_year=2023; positive=130; negative=5308; total=5438
+positive_negative_by_year,is_st,342.0,,info,label_year=2024; positive=342; negative=5096; total=5438
+financial_feature_missing_rate,balance_sheet__序号,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,balance_sheet__资产-货币资金,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,balance_sheet__资产-应收账款,0.076008,,info,missing_rows=2480; total_rows=32628
+financial_feature_missing_rate,balance_sheet__资产-存货,0.085387,,info,missing_rows=2786; total_rows=32628
+financial_feature_missing_rate,balance_sheet__资产-总资产,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,balance_sheet__资产-总资产同比,0.086766,,info,missing_rows=2831; total_rows=32628
+financial_feature_missing_rate,balance_sheet__负债-应付账款,0.0723,,info,missing_rows=2359; total_rows=32628
+financial_feature_missing_rate,balance_sheet__负债-预收账款,0.509164,,info,missing_rows=16613; total_rows=32628
+financial_feature_missing_rate,balance_sheet__负债-总负债,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,balance_sheet__负债-总负债同比,0.086797,,info,missing_rows=2832; total_rows=32628
+financial_feature_missing_rate,balance_sheet__资产负债率,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,balance_sheet__股东权益合计,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,balance_sheet__公告日期,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,report_date,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,balance_sheet__净利润,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__净利润同比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__营业总收入,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__营业总收入同比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__营业总支出-营业支出,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__营业总支出-销售费用,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__营业总支出-管理费用,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__营业总支出-财务费用,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__营业总支出-营业总支出,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__营业利润,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__利润总额,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__净现金流-净现金流,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__净现金流-同比增长,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__经营性现金流-现金流量净额,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__经营性现金流-净现金流占比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__投资性现金流-现金流量净额,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__投资性现金流-净现金流占比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__融资性现金流-现金流量净额,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,balance_sheet__融资性现金流-净现金流占比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__序号,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,income_statement__资产-货币资金,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__资产-应收账款,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__资产-存货,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__资产-总资产,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__资产-总资产同比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__负债-应付账款,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__负债-预收账款,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__负债-总负债,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__负债-总负债同比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__资产负债率,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__股东权益合计,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__公告日期,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,income_statement__净利润,0.070338,,info,missing_rows=2295; total_rows=32628
+financial_feature_missing_rate,income_statement__净利润同比,0.086919,,info,missing_rows=2836; total_rows=32628
+financial_feature_missing_rate,income_statement__营业总收入,0.070798,,info,missing_rows=2310; total_rows=32628
+financial_feature_missing_rate,income_statement__营业总收入同比,0.087839,,info,missing_rows=2866; total_rows=32628
+financial_feature_missing_rate,income_statement__营业总支出-营业支出,0.074415,,info,missing_rows=2428; total_rows=32628
+financial_feature_missing_rate,income_statement__营业总支出-销售费用,0.087072,,info,missing_rows=2841; total_rows=32628
+financial_feature_missing_rate,income_statement__营业总支出-管理费用,0.070859,,info,missing_rows=2312; total_rows=32628
+financial_feature_missing_rate,income_statement__营业总支出-财务费用,0.073495,,info,missing_rows=2398; total_rows=32628
+financial_feature_missing_rate,income_statement__营业总支出-营业总支出,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,income_statement__营业利润,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,income_statement__利润总额,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,income_statement__净现金流-净现金流,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__净现金流-同比增长,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__经营性现金流-现金流量净额,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__经营性现金流-净现金流占比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__投资性现金流-现金流量净额,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__投资性现金流-净现金流占比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__融资性现金流-现金流量净额,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,income_statement__融资性现金流-净现金流占比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__序号,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__资产-货币资金,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__资产-应收账款,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__资产-存货,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__资产-总资产,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__资产-总资产同比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__负债-应付账款,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__负债-预收账款,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__负债-总负债,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__负债-总负债同比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__资产负债率,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__股东权益合计,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__公告日期,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__净利润,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__净利润同比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__营业总收入,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__营业总收入同比,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__营业总支出-营业支出,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__营业总支出-销售费用,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__营业总支出-管理费用,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__营业总支出-财务费用,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__营业总支出-营业总支出,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__营业利润,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__利润总额,1.0,,info,missing_rows=32628; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__净现金流-净现金流,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__净现金流-同比增长,0.086827,,info,missing_rows=2833; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__经营性现金流-现金流量净额,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__经营性现金流-净现金流占比,0.070277,,info,missing_rows=2293; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__投资性现金流-现金流量净额,0.07043,,info,missing_rows=2298; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__投资性现金流-净现金流占比,0.07043,,info,missing_rows=2298; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__融资性现金流-现金流量净额,0.076284,,info,missing_rows=2489; total_rows=32628
+financial_feature_missing_rate,cash_flow_statement__融资性现金流-净现金流占比,0.076284,,info,missing_rows=2489; total_rows=32628

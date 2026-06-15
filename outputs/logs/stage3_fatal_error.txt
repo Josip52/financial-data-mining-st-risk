@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\jiang\Desktop\金融数据挖掘 期末作业\code\09_download_and_extract_annual_reports.py", line 810, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\jiang\Desktop\金融数据挖掘 期末作业\code\09_download_and_extract_annual_reports.py", line 582, in main
+    PDF_DIR.mkdir(parents=True, exist_ok=True)
+    ^^^^^^^
+NameError: name 'PDF_DIR' is not defined

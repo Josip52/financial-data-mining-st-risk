@@ -1,0 +1,10 @@
+﻿check,value,status
+stock_universe_nonempty,5527,pass
+batch_company_count,200,pass
+financial_rows_nonempty,30925,pass
+financial_duplicate_stock_year,0,pass
+annual_companies_covered,200,pass
+annual_duplicate_stock_year,0,pass
+st_label_expected_rows,1200,pass
+st_evidence_nonempty,169,pass
+error_log_rows,0,pass

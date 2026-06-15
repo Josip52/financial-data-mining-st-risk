@@ -1,0 +1,15 @@
+﻿artifact_type,artifact_name,path,description,source_script,ready_for_paper
+table,Sample summary,outputs\results\paper_table_sample_summary.csv,"Sample construction, feature, and FinBERT coverage summary.",code/19_prepare_paper_tables.py,True
+table,Model results,outputs\results\paper_table_model_results.csv,Stage 4 and Stage 5 model metrics on the 2024 test set.,code/19_prepare_paper_tables.py,True
+table,Ablation results,outputs\results\paper_table_ablation_results.csv,Ablation and FinBERT incremental value results.,code/19_prepare_paper_tables.py,True
+table,Threshold results,outputs\results\paper_table_threshold_results.csv,Best F1 threshold and high-recall threshold choices.,code/19_prepare_paper_tables.py,True
+table,Case summary,outputs\results\paper_table_case_summary.csv,Traceable selected cases for paper discussion.,code/19_prepare_paper_tables.py,True
+table,Feature importance,outputs\results\stage6_feature_importance_with_finbert.csv,Feature-level model importance from fitted models.,code/17_model_explainability.py,True
+table,Feature group importance,outputs\results\stage6_feature_group_importance.csv,"Grouped feature importance for financial, risk dictionary, TF-IDF, and FinBERT features.",code/17_model_explainability.py,True
+table,SHAP importance,outputs\results\stage6_shap_importance.csv,Mean absolute SHAP importance on sampled 2024 test rows.,code/17_model_explainability.py,True
+figure,Top feature importance,outputs\figures\stage6_top_feature_importance.png,Top fused-model features by model-native importance.,code/17_model_explainability.py,True
+figure,Feature group importance,outputs\figures\stage6_feature_group_importance.png,Group-level importance for fused model.,code/17_model_explainability.py,True
+figure,SHAP summary,outputs\figures\stage6_shap_summary.png,SHAP beeswarm summary for fused model.,code/17_model_explainability.py,True
+figure,Threshold F1 curve,outputs\figures\stage6_threshold_f1_curve.png,F1 by threshold for financial and fused models.,code/18_threshold_and_case_analysis.py,True
+figure,Precision-recall tradeoff,outputs\figures\stage6_precision_recall_tradeoff.png,Precision-recall tradeoff under threshold changes.,code/18_threshold_and_case_analysis.py,True
+notes,Case analysis notes,outputs\results\stage6_case_analysis_notes.md,Narrative notes for selected cases.,code/18_threshold_and_case_analysis.py,True

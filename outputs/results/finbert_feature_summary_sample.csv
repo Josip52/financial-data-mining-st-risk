@@ -1,0 +1,2 @@
+﻿total_samples,text_read_success_samples,model_input_samples,empty_text_samples,os_error_samples,permission_error_samples,not_found_samples,missing_path_samples,method,model_name,finbert_model_loaded,fallback_reason,gpu_used,runtime_seconds,max_text_chars,max_sentences_per_doc,batch_size,created_at
+100,0,0,100,0,0,0,100,fallback_dictionary,,False,transformers is not installed,False,0.579,4000,10,4,2026-06-14 12:37:54

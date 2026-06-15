@@ -1,0 +1,344 @@
+﻿feature_name,feature_group
+fin_roe,financial
+fin_roa,financial
+fin_debt_asset_ratio,financial
+fin_equity_ratio,financial
+fin_cash_asset_ratio,financial
+fin_receivable_asset_ratio,financial
+fin_inventory_asset_ratio,financial
+fin_quick_ratio_proxy,financial
+fin_current_ratio_proxy,financial
+fin_gross_margin,financial
+fin_net_margin,financial
+fin_revenue_growth,financial
+fin_net_profit_growth,financial
+fin_ocf_to_revenue,financial
+fin_ocf_to_assets,financial
+fin_expense_ratio,financial
+risk_text_length,risk_dict
+risk_going_concern_count,risk_dict
+risk_going_concern_per_10k,risk_dict
+risk_uncertainty_count,risk_dict
+risk_uncertainty_per_10k,risk_dict
+risk_delisting_risk_count,risk_dict
+risk_delisting_risk_per_10k,risk_dict
+risk_special_treatment_count,risk_dict
+risk_special_treatment_per_10k,risk_dict
+risk_impairment_count,risk_dict
+risk_impairment_per_10k,risk_dict
+risk_investigation_count,risk_dict
+risk_investigation_per_10k,risk_dict
+risk_audit_opinion_count,risk_dict
+risk_audit_opinion_per_10k,risk_dict
+risk_liquidity_count,risk_dict
+risk_liquidity_per_10k,risk_dict
+risk_total_count,risk_dict
+risk_total_per_10k,risk_dict
+"tfidf_
+公",tfidf
+"tfidf_
+公司",tfidf
+"tfidf_
+指",tfidf
+"tfidf_
+指
+",tfidf
+tfidf_ .,tfidf
+tfidf_ ..,tfidf
+tfidf_ /,tfidf
+tfidf_ / ,tfidf
+tfidf_ 0,tfidf
+tfidf_ 1,tfidf
+tfidf_ 2,tfidf
+tfidf_ 20,tfidf
+tfidf_ 3,tfidf
+tfidf_ 4,tfidf
+tfidf_ 5,tfidf
+tfidf_ 6,tfidf
+tfidf_ 《,tfidf
+tfidf_ 一,tfidf
+tfidf_ 上,tfidf
+tfidf_ 上海,tfidf
+tfidf_ 中,tfidf
+tfidf_ 公,tfidf
+tfidf_ 公司,tfidf
+tfidf_ 号,tfidf
+tfidf_ 年,tfidf
+tfidf_ 年年,tfidf
+tfidf_ 指,tfidf
+tfidf_ 指 ,tfidf
+tfidf_ 日,tfidf
+tfidf_ 月,tfidf
+tfidf_ 本,tfidf
+tfidf_ 深,tfidf
+tfidf_ 深圳,tfidf
+tfidf_ 第,tfidf
+tfidf_ 股,tfidf
+tfidf_ 释,tfidf
+tfidf_ 释义,tfidf
+tfidf_ 重,tfidf
+tfidf_ 重要,tfidf
+tfidf_. ,tfidf
+tfidf_. 1,tfidf
+tfidf_..,tfidf
+tfidf_.. ,tfidf
+tfidf_...,tfidf
+tfidf_.c,tfidf
+tfidf_.co,tfidf
+tfidf_/ ,tfidf
+tfidf_0 ,tfidf
+tfidf_0 年,tfidf
+tfidf_00,tfidf
+tfidf_01,tfidf
+tfidf_019,tfidf
+tfidf_02,tfidf
+tfidf_020,tfidf
+tfidf_021,tfidf
+tfidf_022,tfidf
+tfidf_023,tfidf
+tfidf_1 ,tfidf
+tfidf_1 年,tfidf
+tfidf_10,tfidf
+tfidf_11,tfidf
+tfidf_12,tfidf
+tfidf_19,tfidf
+tfidf_2 ,tfidf
+tfidf_2 年,tfidf
+tfidf_20,tfidf
+tfidf_20 ,tfidf
+tfidf_201,tfidf
+tfidf_202,tfidf
+tfidf_21,tfidf
+tfidf_21 ,tfidf
+tfidf_22,tfidf
+tfidf_22 ,tfidf
+tfidf_23,tfidf
+tfidf_23 ,tfidf
+tfidf_3 ,tfidf
+tfidf_3 年,tfidf
+tfidf_31,tfidf
+tfidf_4 ,tfidf
+tfidf_5 ,tfidf
+tfidf_6 ,tfidf
+tfidf_7 ,tfidf
+tfidf_8 ,tfidf
+tfidf_9 ,tfidf
+tfidf_an,tfidf
+tfidf_cn,tfidf
+tfidf_co,tfidf
+tfidf_com,tfidf
+tfidf_in,tfidf
+tfidf_ng,tfidf
+tfidf_om,tfidf
+tfidf_ww,tfidf
+tfidf_、 ,tfidf
+tfidf_、主,tfidf
+tfidf_、准,tfidf
+tfidf_、准确,tfidf
+tfidf_、监,tfidf
+tfidf_、监事,tfidf
+tfidf_。 ,tfidf
+tfidf_》 ,tfidf
+tfidf_一、,tfidf
+tfidf_一节,tfidf
+tfidf_一节 ,tfidf
+tfidf_上市,tfidf
+tfidf_上海,tfidf
+tfidf_与分,tfidf
+tfidf_与分析,tfidf
+tfidf_中国,tfidf
+tfidf_中国证,tfidf
+tfidf_主管,tfidf
+tfidf_主要,tfidf
+tfidf_义 ,tfidf
+tfidf_事、,tfidf
+tfidf_事会,tfidf
+tfidf_事务,tfidf
+tfidf_事务所,tfidf
+tfidf_二节,tfidf
+tfidf_交易,tfidf
+tfidf_交易所,tfidf
+tfidf_人员,tfidf
+tfidf_人民,tfidf
+tfidf_代表,tfidf
+tfidf_份有,tfidf
+tfidf_份有限,tfidf
+tfidf_企业,tfidf
+tfidf_伙）,tfidf
+tfidf_会 ,tfidf
+tfidf_会计,tfidf
+tfidf_会计师,tfidf
+tfidf_保证,tfidf
+tfidf_信息,tfidf
+tfidf_全文,tfidf
+tfidf_全文 ,tfidf
+tfidf_全资,tfidf
+tfidf_全资子,tfidf
+tfidf_公司,tfidf
+"tfidf_公司
+",tfidf
+tfidf_公司 ,tfidf
+tfidf_公司2,tfidf
+tfidf_公司的,tfidf
+tfidf_公司简,tfidf
+tfidf_公司，,tfidf
+tfidf_关情,tfidf
+tfidf_关情况,tfidf
+tfidf_内容,tfidf
+tfidf_况 ,tfidf
+tfidf_况 .,tfidf
+tfidf_准确,tfidf
+tfidf_分析,tfidf
+tfidf_分配,tfidf
+tfidf_利润,tfidf
+tfidf_券交,tfidf
+tfidf_券交易,tfidf
+tfidf_办公,tfidf
+tfidf_务所,tfidf
+tfidf_务报,tfidf
+tfidf_务报告,tfidf
+tfidf_务指,tfidf
+tfidf_务指标,tfidf
+tfidf_北京,tfidf
+tfidf_发展,tfidf
+"tfidf_司
+",tfidf
+tfidf_司 ,tfidf
+tfidf_司2,tfidf
+tfidf_司20,tfidf
+tfidf_司的,tfidf
+tfidf_司简,tfidf
+tfidf_司，,tfidf
+tfidf_合伙,tfidf
+tfidf_合伙）,tfidf
+tfidf_名称,tfidf
+tfidf_告 ,tfidf
+tfidf_告中,tfidf
+tfidf_告全,tfidf
+tfidf_告全文,tfidf
+tfidf_告期,tfidf
+tfidf_告的,tfidf
+tfidf_国证,tfidf
+tfidf_地址,tfidf
+tfidf_地址 ,tfidf
+tfidf_址 ,tfidf
+tfidf_子公,tfidf
+tfidf_子公司,tfidf
+tfidf_存在,tfidf
+tfidf_完整,tfidf
+tfidf_工作,tfidf
+tfidf_师事,tfidf
+tfidf_师事务,tfidf
+tfidf_年1,tfidf
+tfidf_年年,tfidf
+tfidf_年年度,tfidf
+tfidf_年度,tfidf
+tfidf_年度报,tfidf
+tfidf_度报,tfidf
+tfidf_度报告,tfidf
+tfidf_性陈,tfidf
+tfidf_性陈述,tfidf
+tfidf_情况,tfidf
+tfidf_情况 ,tfidf
+tfidf_所 ,tfidf
+tfidf_技有,tfidf
+tfidf_技有限,tfidf
+tfidf_技术,tfidf
+tfidf_技股,tfidf
+tfidf_技股份,tfidf
+tfidf_投资,tfidf
+tfidf_投资者,tfidf
+tfidf_报告,tfidf
+tfidf_报告 ,tfidf
+tfidf_报告中,tfidf
+tfidf_报告全,tfidf
+tfidf_报告期,tfidf
+tfidf_报告的,tfidf
+tfidf_披露,tfidf
+"tfidf_指
+",tfidf
+tfidf_指 ,tfidf
+tfidf_指标,tfidf
+tfidf_控股,tfidf
+tfidf_提示,tfidf
+tfidf_文 ,tfidf
+tfidf_文件,tfidf
+tfidf_文名,tfidf
+tfidf_文名称,tfidf
+tfidf_易所,tfidf
+tfidf_有限,tfidf
+tfidf_有限公,tfidf
+tfidf_未来,tfidf
+tfidf_本公,tfidf
+tfidf_本公司,tfidf
+tfidf_本报,tfidf
+tfidf_本报告,tfidf
+tfidf_机构,tfidf
+tfidf_注册,tfidf
+tfidf_深圳,tfidf
+tfidf_用 ,tfidf
+tfidf_电子,tfidf
+tfidf_的真,tfidf
+tfidf_的真实,tfidf
+tfidf_的风,tfidf
+tfidf_的风险,tfidf
+tfidf_监事,tfidf
+tfidf_目录,tfidf
+tfidf_相关,tfidf
+tfidf_相关情,tfidf
+tfidf_真实,tfidf
+tfidf_科技,tfidf
+tfidf_科技有,tfidf
+tfidf_科技股,tfidf
+tfidf_称 ,tfidf
+tfidf_第一,tfidf
+tfidf_第一节,tfidf
+tfidf_第二,tfidf
+tfidf_第十,tfidf
+tfidf_简介,tfidf
+tfidf_简称,tfidf
+tfidf_管理,tfidf
+tfidf_经营,tfidf
+tfidf_联系,tfidf
+tfidf_股东,tfidf
+tfidf_股份,tfidf
+tfidf_股份有,tfidf
+tfidf_股本,tfidf
+tfidf_股票,tfidf
+tfidf_节 ,tfidf
+tfidf_节 公,tfidf
+tfidf_董事,tfidf
+tfidf_董事会,tfidf
+tfidf_计师,tfidf
+tfidf_计师事,tfidf
+tfidf_讨论,tfidf
+tfidf_讨论与,tfidf
+tfidf_论与,tfidf
+tfidf_论与分,tfidf
+tfidf_证券,tfidf
+tfidf_证券交,tfidf
+tfidf_负责,tfidf
+tfidf_负责人,tfidf
+tfidf_财务,tfidf
+tfidf_财务报,tfidf
+tfidf_财务指,tfidf
+tfidf_责人,tfidf
+tfidf_责任,tfidf
+tfidf_资子,tfidf
+tfidf_资子公,tfidf
+tfidf_资者,tfidf
+tfidf_适用,tfidf
+tfidf_适用 ,tfidf
+tfidf_释义,tfidf
+tfidf_释义 ,tfidf
+tfidf_重大,tfidf
+tfidf_重要,tfidf
+tfidf_陈述,tfidf
+tfidf_限公,tfidf
+tfidf_限公司,tfidf
+tfidf_集团,tfidf
+tfidf_风险,tfidf
+tfidf_） ,tfidf
+tfidf_，不,tfidf
+tfidf_，公,tfidf
+tfidf_，公司,tfidf

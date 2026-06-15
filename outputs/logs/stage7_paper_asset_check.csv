@@ -1,0 +1,29 @@
+﻿asset_type,asset_name,path,status,detail,checked_at
+table,Sample summary,outputs\results\paper_table_sample_summary.csv,pass,file exists and non-empty,2026-06-15 11:31:51
+table,Model results,outputs\results\paper_table_model_results.csv,pass,file exists and non-empty,2026-06-15 11:31:51
+table,Ablation results,outputs\results\paper_table_ablation_results.csv,pass,file exists and non-empty,2026-06-15 11:31:51
+table,Threshold results,outputs\results\paper_table_threshold_results.csv,pass,file exists and non-empty,2026-06-15 11:31:51
+table,Case summary,outputs\results\paper_table_case_summary.csv,pass,file exists and non-empty,2026-06-15 11:31:51
+table,Feature importance,outputs\results\stage6_feature_importance_with_finbert.csv,pass,file exists and non-empty,2026-06-15 11:31:51
+table,Feature group importance,outputs\results\stage6_feature_group_importance.csv,pass,file exists and non-empty,2026-06-15 11:31:51
+table,SHAP importance,outputs\results\stage6_shap_importance.csv,pass,file exists and non-empty,2026-06-15 11:31:51
+figure,Top feature importance,outputs\figures\stage6_top_feature_importance.png,pass,file exists and non-empty,2026-06-15 11:31:51
+figure,Feature group importance,outputs\figures\stage6_feature_group_importance.png,pass,file exists and non-empty,2026-06-15 11:31:51
+figure,SHAP summary,outputs\figures\stage6_shap_summary.png,pass,file exists and non-empty,2026-06-15 11:31:51
+figure,Threshold F1 curve,outputs\figures\stage6_threshold_f1_curve.png,pass,file exists and non-empty,2026-06-15 11:31:51
+figure,Precision-recall tradeoff,outputs\figures\stage6_precision_recall_tradeoff.png,pass,file exists and non-empty,2026-06-15 11:31:51
+notes,Case analysis notes,outputs\results\stage6_case_analysis_notes.md,pass,file exists and non-empty,2026-06-15 11:31:51
+key_table,paper_table_sample_summary.csv,outputs\results\paper_table_sample_summary.csv,pass,"38 rows, 3 columns",2026-06-15 11:31:51
+key_table,paper_table_model_results.csv,outputs\results\paper_table_model_results.csv,pass,"8 rows, 12 columns",2026-06-15 11:31:51
+key_table,paper_table_ablation_results.csv,outputs\results\paper_table_ablation_results.csv,pass,"10 rows, 23 columns",2026-06-15 11:31:51
+key_table,paper_table_threshold_results.csv,outputs\results\paper_table_threshold_results.csv,pass,"4 rows, 7 columns",2026-06-15 11:31:51
+key_table,paper_table_case_summary.csv,outputs\results\paper_table_case_summary.csv,pass,"4 rows, 14 columns",2026-06-15 11:31:51
+key_figure,stage6_top_feature_importance.png,outputs\figures\stage6_top_feature_importance.png,pass,142480 bytes,2026-06-15 11:31:51
+key_figure,stage6_feature_group_importance.png,outputs\figures\stage6_feature_group_importance.png,pass,40466 bytes,2026-06-15 11:31:51
+key_figure,stage6_shap_summary.png,outputs\figures\stage6_shap_summary.png,pass,447583 bytes,2026-06-15 11:31:51
+key_figure,stage6_threshold_f1_curve.png,outputs\figures\stage6_threshold_f1_curve.png,pass,100014 bytes,2026-06-15 11:31:51
+key_figure,stage6_precision_recall_tradeoff.png,outputs\figures\stage6_precision_recall_tradeoff.png,pass,86476 bytes,2026-06-15 11:31:51
+case,正确识别ST,outputs\results\paper_table_case_summary.csv,pass,case present,2026-06-15 11:31:51
+case,漏判ST,outputs\results\paper_table_case_summary.csv,pass,case present,2026-06-15 11:31:51
+case,误报非ST,outputs\results\paper_table_case_summary.csv,pass,case present,2026-06-15 11:31:51
+case,文本/FinBERT增量信号,outputs\results\paper_table_case_summary.csv,pass,case present,2026-06-15 11:31:51

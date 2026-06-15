@@ -1,0 +1,354 @@
+﻿feature_name,mean_abs_shap,sample_rows,model,rank
+risk_special_treatment_count,0.028668973736955324,500,fused_model_with_finbert,1
+risk_total_count,0.025028572425707322,500,fused_model_with_finbert,2
+tfidf_分配,0.02486224643373785,500,fused_model_with_finbert,3
+risk_special_treatment_per_10k,0.023991525836942387,500,fused_model_with_finbert,4
+risk_total_per_10k,0.023498158900923674,500,fused_model_with_finbert,5
+fin_roa,0.021302242125903977,500,fused_model_with_finbert,6
+fin_net_margin,0.014891381151267724,500,fused_model_with_finbert,7
+fin_current_ratio_proxy,0.01481239408581721,500,fused_model_with_finbert,8
+fin_expense_ratio,0.01379694939581239,500,fused_model_with_finbert,9
+fin_net_profit_growth,0.01229854867385091,500,fused_model_with_finbert,10
+fin_debt_asset_ratio,0.01145829006528874,500,fused_model_with_finbert,11
+fin_equity_ratio,0.010925588060285497,500,fused_model_with_finbert,12
+fin_quick_ratio_proxy,0.009428416515505245,500,fused_model_with_finbert,13
+fin_revenue_growth,0.00927756814026725,500,fused_model_with_finbert,14
+tfidf_股本,0.008530952390925753,500,fused_model_with_finbert,15
+fin_roe,0.00817703492064433,500,fused_model_with_finbert,16
+tfidf_利润,0.007319953823906717,500,fused_model_with_finbert,17
+fin_ocf_to_assets,0.006658374385302049,500,fused_model_with_finbert,18
+tfidf_券交易,0.0064331698306859695,500,fused_model_with_finbert,19
+tfidf_，不,0.006397757605224125,500,fused_model_with_finbert,20
+tfidf_证券交,0.005897915418324627,500,fused_model_with_finbert,21
+tfidf_交易所,0.004808487035686118,500,fused_model_with_finbert,22
+fin_gross_margin,0.004741557888744897,500,fused_model_with_finbert,23
+tfidf_股票,0.004569987240206868,500,fused_model_with_finbert,24
+tfidf_交易,0.0044035464168475135,500,fused_model_with_finbert,25
+tfidf_ 号,0.004256830389570252,500,fused_model_with_finbert,26
+fin_cash_asset_ratio,0.00418710288402229,500,fused_model_with_finbert,27
+tfidf_上市,0.004144827447926648,500,fused_model_with_finbert,28
+fin_receivable_asset_ratio,0.00403705413161477,500,fused_model_with_finbert,29
+fin_ocf_to_revenue,0.004006694728189211,500,fused_model_with_finbert,30
+tfidf_易所,0.003427773645946237,500,fused_model_with_finbert,31
+tfidf_投资者,0.003329825170296346,500,fused_model_with_finbert,32
+tfidf_相关,0.003252108953741496,500,fused_model_with_finbert,33
+tfidf_报告 ,0.003213002641257514,500,fused_model_with_finbert,34
+finbert_neutral_mean,0.003158634125989537,500,fused_model_with_finbert,35
+tfidf_ 股,0.0030588535914623963,500,fused_model_with_finbert,36
+tfidf_告 ,0.003000162045323281,500,fused_model_with_finbert,37
+tfidf_全文,0.0029044842401148006,500,fused_model_with_finbert,38
+finbert_positive_mean,0.0028939269395120313,500,fused_model_with_finbert,39
+tfidf_资者,0.0027780050511288608,500,fused_model_with_finbert,40
+tfidf_券交,0.002731097196270985,500,fused_model_with_finbert,41
+fin_inventory_asset_ratio,0.0026738586067767025,500,fused_model_with_finbert,42
+tfidf_、监,0.0025347007972479634,500,fused_model_with_finbert,43
+tfidf_报告全,0.002525692143412927,500,fused_model_with_finbert,44
+tfidf_告全,0.0024625564196580755,500,fused_model_with_finbert,45
+tfidf_深圳,0.0023816683977868156,500,fused_model_with_finbert,46
+risk_audit_opinion_count,0.0022735669740884795,500,fused_model_with_finbert,47
+tfidf_告全文,0.0022512052195605933,500,fused_model_with_finbert,48
+finbert_positive_max,0.0022433458061969697,500,fused_model_with_finbert,49
+finbert_negative_max,0.00221023287777266,500,fused_model_with_finbert,50
+risk_delisting_risk_count,0.0021109935176619197,500,fused_model_with_finbert,51
+risk_audit_opinion_per_10k,0.0020794558320771446,500,fused_model_with_finbert,52
+tfidf_、监事,0.002067154734560895,500,fused_model_with_finbert,53
+tfidf_10,0.0019538578536222955,500,fused_model_with_finbert,54
+tfidf_内容,0.0018566184607296736,500,fused_model_with_finbert,55
+tfidf_3 ,0.0017798806316514427,500,fused_model_with_finbert,56
+tfidf_20,0.0017711847488740818,500,fused_model_with_finbert,57
+tfidf_司2,0.0017342779887284953,500,fused_model_with_finbert,58
+tfidf_本公司,0.0017215948612559246,500,fused_model_with_finbert,59
+tfidf_司20,0.0016919780025212506,500,fused_model_with_finbert,60
+tfidf_0 ,0.0016274593034996266,500,fused_model_with_finbert,61
+tfidf_监事,0.00160780982694046,500,fused_model_with_finbert,62
+finbert_negative_mean,0.0015889859411331996,500,fused_model_with_finbert,63
+tfidf_9 ,0.0015807884360369202,500,fused_model_with_finbert,64
+tfidf_00,0.00154786114612135,500,fused_model_with_finbert,65
+tfidf_/ ,0.0014930850523036453,500,fused_model_with_finbert,66
+risk_delisting_risk_per_10k,0.0014849131917883448,500,fused_model_with_finbert,67
+tfidf_1 ,0.0014834485198135868,500,fused_model_with_finbert,68
+tfidf_事会,0.0014645851803957652,500,fused_model_with_finbert,69
+tfidf_、 ,0.0014526709477311254,500,fused_model_with_finbert,70
+tfidf_020,0.001425893553856231,500,fused_model_with_finbert,71
+finbert_sentiment_score_mean,0.0014064538304912227,500,fused_model_with_finbert,72
+tfidf_的真实,0.0013996469040163863,500,fused_model_with_finbert,73
+tfidf_an,0.0013498578753088936,500,fused_model_with_finbert,74
+tfidf_投资,0.0013475524929496268,500,fused_model_with_finbert,75
+tfidf_ 4,0.0013314123459706288,500,fused_model_with_finbert,76
+tfidf_董事,0.0013212203462964983,500,fused_model_with_finbert,77
+tfidf_与分,0.001314836774933761,500,fused_model_with_finbert,78
+tfidf_01,0.0013108343220645173,500,fused_model_with_finbert,79
+tfidf_分析,0.001309893221428024,500,fused_model_with_finbert,80
+tfidf_指 ,0.0012981397403509815,500,fused_model_with_finbert,81
+tfidf_事务,0.0012876525742283762,500,fused_model_with_finbert,82
+tfidf_ 指 ,0.0012740363925730488,500,fused_model_with_finbert,83
+tfidf_主要,0.001269241168482291,500,fused_model_with_finbert,84
+tfidf_告中,0.0012594675684346678,500,fused_model_with_finbert,85
+tfidf_202,0.0012302251824075812,500,fused_model_with_finbert,86
+tfidf_in,0.0012191546560012543,500,fused_model_with_finbert,87
+tfidf_存在,0.0011940439899807988,500,fused_model_with_finbert,88
+finbert_positive_share_050,0.0011898703444456183,500,fused_model_with_finbert,89
+tfidf_发展,0.0011829841187612434,500,fused_model_with_finbert,90
+tfidf_报告中,0.0011748794305517986,500,fused_model_with_finbert,91
+tfidf_报告期,0.0011742441445406911,500,fused_model_with_finbert,92
+tfidf_ng,0.0011687585167642657,500,fused_model_with_finbert,93
+tfidf_本公,0.0011673254930451976,500,fused_model_with_finbert,94
+tfidf_董事会,0.0011659413375507321,500,fused_model_with_finbert,95
+tfidf_论与,0.0011596608051137793,500,fused_model_with_finbert,96
+tfidf_科技,0.0011534450681926294,500,fused_model_with_finbert,97
+tfidf_ 一,0.0010882413922460575,500,fused_model_with_finbert,98
+tfidf_目录,0.0010880740006478271,500,fused_model_with_finbert,99
+tfidf_ 指,0.0010806095223069873,500,fused_model_with_finbert,100
+tfidf_股份,0.0010561250986145501,500,fused_model_with_finbert,101
+tfidf_报告的,0.0010556746835366536,500,fused_model_with_finbert,102
+tfidf_讨论与,0.0010547732658896971,500,fused_model_with_finbert,103
+tfidf_02,0.0010540227197931725,500,fused_model_with_finbert,104
+tfidf_的风,0.001051587859478416,500,fused_model_with_finbert,105
+tfidf_工作,0.001046982106775801,500,fused_model_with_finbert,106
+tfidf_信息,0.0010420581131177931,500,fused_model_with_finbert,107
+tfidf_中国,0.001040878376077533,500,fused_model_with_finbert,108
+tfidf_与分析,0.001037583854621051,500,fused_model_with_finbert,109
+tfidf_ /,0.0010355193102259952,500,fused_model_with_finbert,110
+tfidf_计师,0.0010194227550454243,500,fused_model_with_finbert,111
+tfidf_份有,0.0010137109343145332,500,fused_model_with_finbert,112
+tfidf_企业,0.0010111545299876703,500,fused_model_with_finbert,113
+tfidf_cn,0.0010107097780567896,500,fused_model_with_finbert,114
+tfidf_6 ,0.0010068525426213052,500,fused_model_with_finbert,115
+tfidf_ww,0.001006458240209818,500,fused_model_with_finbert,116
+tfidf_主管,0.0010040623759304112,500,fused_model_with_finbert,117
+tfidf_合伙,0.0010033706496739914,500,fused_model_with_finbert,118
+tfidf_科技股,0.001003341190501606,500,fused_model_with_finbert,119
+tfidf_司简,0.0009991437221747795,500,fused_model_with_finbert,120
+tfidf_师事务,0.0009964002144069685,500,fused_model_with_finbert,121
+tfidf_全文 ,0.0009962947301908151,500,fused_model_with_finbert,122
+tfidf_技术,0.000990660867089646,500,fused_model_with_finbert,123
+tfidf_文 ,0.0009883348997600308,500,fused_model_with_finbert,124
+tfidf_. ,0.000986719523230155,500,fused_model_with_finbert,125
+tfidf_限公司,0.0009719364579657056,500,fused_model_with_finbert,126
+tfidf_会 ,0.000970669288427419,500,fused_model_with_finbert,127
+tfidf_性陈,0.0009622167430480752,500,fused_model_with_finbert,128
+tfidf_的风险,0.0009591718738083908,500,fused_model_with_finbert,129
+tfidf_023,0.0009585635345502235,500,fused_model_with_finbert,130
+tfidf_股东,0.0009551939577498723,500,fused_model_with_finbert,131
+tfidf_4 ,0.0009469457134147973,500,fused_model_with_finbert,132
+tfidf_管理,0.0009426142173046295,500,fused_model_with_finbert,133
+tfidf_.. ,0.0009413860383592666,500,fused_model_with_finbert,134
+tfidf_ 2,0.0009405066807635142,500,fused_model_with_finbert,135
+tfidf_ 1,0.0009397540241873282,500,fused_model_with_finbert,136
+tfidf_.c,0.0009330443742276352,500,fused_model_with_finbert,137
+tfidf_技股,0.0009225383428427865,500,fused_model_with_finbert,138
+tfidf_真实,0.0009100976300733528,500,fused_model_with_finbert,139
+tfidf_一、,0.0009086200535860984,500,fused_model_with_finbert,140
+tfidf_第二,0.0009034918486703816,500,fused_model_with_finbert,141
+tfidf_有限公,0.0009034400622174967,500,fused_model_with_finbert,142
+tfidf_司 ,0.000898163186204754,500,fused_model_with_finbert,143
+tfidf_股份有,0.0008962841127878049,500,fused_model_with_finbert,144
+tfidf_论与分,0.000893271854525292,500,fused_model_with_finbert,145
+tfidf_上海,0.0008899753633141379,500,fused_model_with_finbert,146
+tfidf_风险,0.0008725432735441531,500,fused_model_with_finbert,147
+tfidf_电子,0.000865123970996193,500,fused_model_with_finbert,148
+tfidf_中国证,0.0008649518821364187,500,fused_model_with_finbert,149
+tfidf_控股,0.0008593069373287622,500,fused_model_with_finbert,150
+tfidf_人员,0.000856389921754767,500,fused_model_with_finbert,151
+tfidf_限公,0.0008421660945245242,500,fused_model_with_finbert,152
+tfidf_ 上,0.0008394013575745563,500,fused_model_with_finbert,153
+tfidf_公司 ,0.0008372870560112928,500,fused_model_with_finbert,154
+tfidf_公司2,0.0008204664898029891,500,fused_model_with_finbert,155
+tfidf_计师事,0.0008179272297953044,500,fused_model_with_finbert,156
+tfidf_） ,0.0008135468775247436,500,fused_model_with_finbert,157
+tfidf_关情况,0.000813322721989709,500,fused_model_with_finbert,158
+tfidf_ 0,0.0008069436972022952,500,fused_model_with_finbert,159
+tfidf_技股份,0.0008031934917748864,500,fused_model_with_finbert,160
+tfidf_公司,0.0008003893228452094,500,fused_model_with_finbert,161
+tfidf_责任,0.0007928556177480172,500,fused_model_with_finbert,162
+tfidf_讨论,0.000790644423844855,500,fused_model_with_finbert,163
+tfidf_ 《,0.0007887322197757237,500,fused_model_with_finbert,164
+tfidf_ 本,0.0007865783812465926,500,fused_model_with_finbert,165
+tfidf_31,0.0007858491670300098,500,fused_model_with_finbert,166
+tfidf_ 3,0.0007852785868047861,500,fused_model_with_finbert,167
+tfidf_机构,0.0007827862056192792,500,fused_model_with_finbert,168
+tfidf_.co,0.0007824539352392831,500,fused_model_with_finbert,169
+tfidf_重大,0.0007821372096959697,500,fused_model_with_finbert,170
+tfidf_重要,0.0007779242861034027,500,fused_model_with_finbert,171
+tfidf_8 ,0.0007735384799976323,500,fused_model_with_finbert,172
+tfidf_年年度,0.0007724917654880247,500,fused_model_with_finbert,173
+tfidf_021,0.0007696093205868631,500,fused_model_with_finbert,174
+tfidf_本报,0.0007625720388677799,500,fused_model_with_finbert,175
+tfidf_第十,0.000762372895489733,500,fused_model_with_finbert,176
+tfidf_。 ,0.0007613418670244179,500,fused_model_with_finbert,177
+tfidf_披露,0.0007566623811139902,500,fused_model_with_finbert,178
+tfidf_公司的,0.0007561016046878699,500,fused_model_with_finbert,179
+tfidf_有限,0.0007473394472274,500,fused_model_with_finbert,180
+tfidf_ 中,0.0007397223078333035,500,fused_model_with_finbert,181
+tfidf_证券,0.0007362519748193612,500,fused_model_with_finbert,182
+tfidf_务所,0.0007361911361802077,500,fused_model_with_finbert,183
+tfidf_5 ,0.000736004977245172,500,fused_model_with_finbert,184
+tfidf_告的,0.0007353467951812708,500,fused_model_with_finbert,185
+tfidf_人民,0.0007345548743049781,500,fused_model_with_finbert,186
+tfidf_用 ,0.0007336130115962807,500,fused_model_with_finbert,187
+tfidf_保证,0.0007303562038083851,500,fused_model_with_finbert,188
+tfidf_国证,0.000726851076692139,500,fused_model_with_finbert,189
+tfidf_注册,0.0007264044607158458,500,fused_model_with_finbert,190
+tfidf_ 深,0.0007241650926543207,500,fused_model_with_finbert,191
+tfidf_21 ,0.0007204711717619687,500,fused_model_with_finbert,192
+tfidf_co,0.0007165691827816341,500,fused_model_with_finbert,193
+tfidf_、主,0.0007122198623613658,500,fused_model_with_finbert,194
+tfidf_师事,0.0007116128572437054,500,fused_model_with_finbert,195
+tfidf_释义,0.0007099823743193991,500,fused_model_with_finbert,196
+tfidf_经营,0.0007058924010393982,500,fused_model_with_finbert,197
+tfidf_. 1,0.0007006494352239616,500,fused_model_with_finbert,198
+tfidf_23,0.0007003969247411024,500,fused_model_with_finbert,199
+tfidf_ 月,0.0006983849060692763,500,fused_model_with_finbert,200
+tfidf_2 ,0.0006878054130465076,500,fused_model_with_finbert,201
+tfidf_ / ,0.0006838511272431682,500,fused_model_with_finbert,202
+tfidf_指标,0.0006717666967803995,500,fused_model_with_finbert,203
+tfidf_》 ,0.0006714612427571891,500,fused_model_with_finbert,204
+tfidf_未来,0.0006696169594306645,500,fused_model_with_finbert,205
+tfidf_7 ,0.0006684369462242352,500,fused_model_with_finbert,206
+tfidf_情况,0.0006655029096131763,500,fused_model_with_finbert,207
+tfidf_ 年,0.0006614357353861784,500,fused_model_with_finbert,208
+tfidf_份有限,0.0006600065206598626,500,fused_model_with_finbert,209
+tfidf_地址 ,0.0006543031383132202,500,fused_model_with_finbert,210
+tfidf_ 上海,0.0006508932760940565,500,fused_model_with_finbert,211
+tfidf_适用 ,0.0006504391589133589,500,fused_model_with_finbert,212
+tfidf_报告,0.0006466792393029934,500,fused_model_with_finbert,213
+tfidf_本报告,0.0006399600948113602,500,fused_model_with_finbert,214
+tfidf_况 ,0.0006359180280007755,500,fused_model_with_finbert,215
+tfidf_伙）,0.000631487158277353,500,fused_model_with_finbert,216
+tfidf_年度,0.0006253955872992039,500,fused_model_with_finbert,217
+tfidf_公司简,0.0006242094437763844,500,fused_model_with_finbert,218
+tfidf_21,0.0006216432665357991,500,fused_model_with_finbert,219
+tfidf_义 ,0.0006201989366289747,500,fused_model_with_finbert,220
+tfidf_陈述,0.000619699301382786,500,fused_model_with_finbert,221
+tfidf_事务所,0.0006189787066117998,500,fused_model_with_finbert,222
+tfidf_...,0.000617212077093877,500,fused_model_with_finbert,223
+tfidf_..,0.0006130675567717352,500,fused_model_with_finbert,224
+tfidf_所 ,0.000610925588852339,500,fused_model_with_finbert,225
+tfidf_责人,0.000610149913501003,500,fused_model_with_finbert,226
+tfidf_务指,0.0006050375390882251,500,fused_model_with_finbert,227
+tfidf_事、,0.0006024088299190134,500,fused_model_with_finbert,228
+tfidf_ 5,0.0006008889885332472,500,fused_model_with_finbert,229
+tfidf_22,0.000600855739797685,500,fused_model_with_finbert,230
+tfidf_相关情,0.0005995740310152746,500,fused_model_with_finbert,231
+tfidf_合伙）,0.0005988948562540762,500,fused_model_with_finbert,232
+tfidf_公司，,0.0005928092623047116,500,fused_model_with_finbert,233
+tfidf_ 6,0.0005910770672973184,500,fused_model_with_finbert,234
+tfidf_简称,0.0005895143236296222,500,fused_model_with_finbert,235
+tfidf_一节,0.000589441619040595,500,fused_model_with_finbert,236
+tfidf_完整,0.0005837979506106649,500,fused_model_with_finbert,237
+tfidf_20 ,0.0005786451076517025,500,fused_model_with_finbert,238
+tfidf_1 年,0.0005784930601599725,500,fused_model_with_finbert,239
+"tfidf_公司
+",0.0005774608172582713,500,fused_model_with_finbert,240
+tfidf_ 20,0.0005767750593067037,500,fused_model_with_finbert,241
+tfidf_0 年,0.0005717191699276212,500,fused_model_with_finbert,242
+tfidf_地址,0.0005698733188238116,500,fused_model_with_finbert,243
+tfidf_资子,0.0005696828471565752,500,fused_model_with_finbert,244
+tfidf_财务指,0.0005660689949981762,500,fused_model_with_finbert,245
+tfidf_释义 ,0.0005589934137056517,500,fused_model_with_finbert,246
+tfidf_节 公,0.0005576192825317976,500,fused_model_with_finbert,247
+tfidf_二节,0.0005563523660758017,500,fused_model_with_finbert,248
+tfidf_，公,0.0005552916188645908,500,fused_model_with_finbert,249
+tfidf_度报,0.0005542419395778964,500,fused_model_with_finbert,250
+finbert_negative_share_050,0.0005531627941431787,500,fused_model_with_finbert,251
+tfidf_ 第,0.0005515807343286778,500,fused_model_with_finbert,252
+risk_going_concern_per_10k,0.0005444613301090207,500,fused_model_with_finbert,253
+tfidf_ 深圳,0.0005417831936260806,500,fused_model_with_finbert,254
+tfidf_北京,0.0005411637362341556,500,fused_model_with_finbert,255
+tfidf_第一,0.0005350161278539218,500,fused_model_with_finbert,256
+tfidf_ ..,0.0005341134757702226,500,fused_model_with_finbert,257
+tfidf_一节 ,0.0005339406839004169,500,fused_model_with_finbert,258
+tfidf_务指标,0.0005332939273079996,500,fused_model_with_finbert,259
+tfidf_关情,0.0005304834600433867,500,fused_model_with_finbert,260
+risk_text_length,0.0005280583202019309,500,fused_model_with_finbert,261
+tfidf_第一节,0.0005232189786767213,500,fused_model_with_finbert,262
+tfidf_ 年年,0.0005188622485746298,500,fused_model_with_finbert,263
+tfidf_务报告,0.000517824870832063,500,fused_model_with_finbert,264
+tfidf_全资子,0.0005159061807947399,500,fused_model_with_finbert,265
+tfidf_称 ,0.0005139305854535918,500,fused_model_with_finbert,266
+tfidf_负责,0.000505588134765919,500,fused_model_with_finbert,267
+tfidf_告期,0.0005045662838624585,500,fused_model_with_finbert,268
+tfidf_科技有,0.0005045338885842098,500,fused_model_with_finbert,269
+tfidf_址 ,0.0005036992030777555,500,fused_model_with_finbert,270
+tfidf_司，,0.0005034243607162095,500,fused_model_with_finbert,271
+tfidf_简介,0.0005024280172231927,500,fused_model_with_finbert,272
+tfidf_年度报,0.0005008411199920907,500,fused_model_with_finbert,273
+tfidf_ 公,0.0004987659009440181,500,fused_model_with_finbert,274
+tfidf_12,0.0004938103114565269,500,fused_model_with_finbert,275
+tfidf_司的,0.0004891944042054686,500,fused_model_with_finbert,276
+tfidf_子公,0.00048407463550015925,500,fused_model_with_finbert,277
+tfidf_代表,0.00047981438816002567,500,fused_model_with_finbert,278
+tfidf_情况 ,0.00047698722020281573,500,fused_model_with_finbert,279
+tfidf_办公,0.000474861237003553,500,fused_model_with_finbert,280
+tfidf_适用,0.00047484067902617315,500,fused_model_with_finbert,281
+tfidf_集团,0.0004739536413833506,500,fused_model_with_finbert,282
+tfidf_提示,0.00046504489355564063,500,fused_model_with_finbert,283
+tfidf_ 日,0.0004627395445613913,500,fused_model_with_finbert,284
+tfidf_财务,0.00045959092737169876,500,fused_model_with_finbert,285
+tfidf_文名,0.00045796398717758944,500,fused_model_with_finbert,286
+risk_uncertainty_count,0.0004573632240624532,500,fused_model_with_finbert,287
+tfidf_联系,0.0004544538895201683,500,fused_model_with_finbert,288
+tfidf_资子公,0.00045077441552554966,500,fused_model_with_finbert,289
+tfidf_会计师,0.00044658586474565046,500,fused_model_with_finbert,290
+tfidf_com,0.00044303687036961113,500,fused_model_with_finbert,291
+tfidf_ 公司,0.0004424999796694993,500,fused_model_with_finbert,292
+tfidf_、准确,0.0004423157897834096,500,fused_model_with_finbert,293
+tfidf_节 ,0.00043757551728879117,500,fused_model_with_finbert,294
+tfidf_子公司,0.00043018373987749385,500,fused_model_with_finbert,295
+tfidf_技有,0.00042973896752819806,500,fused_model_with_finbert,296
+tfidf_om,0.00042846239592046677,500,fused_model_with_finbert,297
+tfidf_，公司,0.00042710482570226766,500,fused_model_with_finbert,298
+tfidf_22 ,0.0004268528124848115,500,fused_model_with_finbert,299
+tfidf_名称,0.0004243849845466912,500,fused_model_with_finbert,300
+tfidf_ .,0.00042414231905540923,500,fused_model_with_finbert,301
+tfidf_的真,0.0004192418359314728,500,fused_model_with_finbert,302
+tfidf_文件,0.00041808660364993534,500,fused_model_with_finbert,303
+tfidf_ 释义,0.0004152208527591245,500,fused_model_with_finbert,304
+tfidf_ 重,0.0004151204606575408,500,fused_model_with_finbert,305
+tfidf_财务报,0.0004123504589279677,500,fused_model_with_finbert,306
+tfidf_性陈述,0.0004100340520509915,500,fused_model_with_finbert,307
+tfidf_况 .,0.00040589237474990703,500,fused_model_with_finbert,308
+tfidf_、准,0.0003971871287374114,500,fused_model_with_finbert,309
+tfidf_年1,0.00039453217668941024,500,fused_model_with_finbert,310
+tfidf_年年,0.0003941816533841131,500,fused_model_with_finbert,311
+tfidf_11,0.00038335309322930575,500,fused_model_with_finbert,312
+tfidf_文名称,0.0003783403833733054,500,fused_model_with_finbert,313
+tfidf_19,0.0003737330775955978,500,fused_model_with_finbert,314
+"tfidf_司
+",0.000371367015697982,500,fused_model_with_finbert,315
+tfidf_准确,0.0003696727074706629,500,fused_model_with_finbert,316
+tfidf_ 重要,0.00036686428221048025,500,fused_model_with_finbert,317
+finbert_text_available,0.00036577955011950854,500,fused_model_with_finbert,318
+tfidf_度报告,0.00036436305333148146,500,fused_model_with_finbert,319
+finbert_sentence_count,0.0003519264115323648,500,fused_model_with_finbert,320
+tfidf_务报,0.000348857244089396,500,fused_model_with_finbert,321
+risk_going_concern_count,0.0003418874397443258,500,fused_model_with_finbert,322
+risk_investigation_count,0.0003390023817378928,500,fused_model_with_finbert,323
+tfidf_技有限,0.000338195374842914,500,fused_model_with_finbert,324
+tfidf_会计,0.0003218967501211435,500,fused_model_with_finbert,325
+tfidf_ 释,0.0003038478888401371,500,fused_model_with_finbert,326
+tfidf_23 ,0.00030047799567416806,500,fused_model_with_finbert,327
+tfidf_201,0.0002991477806105516,500,fused_model_with_finbert,328
+tfidf_全资,0.00029716197823125804,500,fused_model_with_finbert,329
+tfidf_3 年,0.000297065516860103,500,fused_model_with_finbert,330
+tfidf_019,0.00029668058122648807,500,fused_model_with_finbert,331
+tfidf_负责人,0.00028956390488705115,500,fused_model_with_finbert,332
+tfidf_022,0.0002673583932284981,500,fused_model_with_finbert,333
+"tfidf_
+公",0.00026332876906499806,500,fused_model_with_finbert,334
+risk_investigation_per_10k,0.0002562878230376392,500,fused_model_with_finbert,335
+risk_uncertainty_per_10k,0.0002519729810316373,500,fused_model_with_finbert,336
+"tfidf_
+公司",0.00024558162698380367,500,fused_model_with_finbert,337
+"tfidf_
+指
+",0.0001802153716386977,500,fused_model_with_finbert,338
+"tfidf_指
+",0.00015449401787763075,500,fused_model_with_finbert,339
+risk_impairment_count,0.00015359379991726764,500,fused_model_with_finbert,340
+tfidf_2 年,0.00012839005265220381,500,fused_model_with_finbert,341
+risk_liquidity_per_10k,0.00012787911410250404,500,fused_model_with_finbert,342
+risk_impairment_per_10k,0.000107554820288027,500,fused_model_with_finbert,343
+"tfidf_
+指",6.473332470821556e-05,500,fused_model_with_finbert,344
+risk_liquidity_count,6.386596512577415e-05,500,fused_model_with_finbert,345

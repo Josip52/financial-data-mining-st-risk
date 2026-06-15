@@ -1,0 +1,10 @@
+﻿model,feature_group,method,group_importance,feature_count,group_importance_share,rank
+financial_model,financial,abs_coef_times_feature_std,5.363373444445398,16,1.0,1
+finbert_only_model,finbert_sentiment,abs_coef_times_feature_std,3.975478219982844,10,1.0,1
+fused_model_with_finbert,tfidf,feature_importances_,0.4819828425157084,300,0.4819828425157085,1
+fused_model_with_finbert,financial,feature_importances_,0.31312834151629837,16,0.3131283415162984,2
+fused_model_with_finbert,risk_dict,feature_importances_,0.18690353990996234,19,0.18690353990996236,3
+fused_model_with_finbert,finbert_sentiment,feature_importances_,0.0179852760580307,10,0.017985276058030703,4
+fused_model_without_finbert,tfidf,feature_importances_,0.5037810367503719,300,0.5037810367503719,1
+fused_model_without_finbert,financial,feature_importances_,0.30555081814466406,16,0.30555081814466406,2
+fused_model_without_finbert,risk_dict,feature_importances_,0.1906681451049641,19,0.1906681451049641,3

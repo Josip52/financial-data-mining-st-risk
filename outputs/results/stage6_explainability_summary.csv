@@ -1,0 +1,3 @@
+﻿item,status,detail,created_at
+shap,shap_success; sample_rows=500; shap_version=0.52.0,version=0.52.0,2026-06-15 10:23:21
+feature_importance,success,model-native importances and coefficient-based importances generated,2026-06-15 10:23:21

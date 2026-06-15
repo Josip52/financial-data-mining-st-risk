@@ -1,0 +1,7 @@
+﻿check_item,status,detail,checked_at
+data\processed\feature_matrix_X_with_finbert.npz,pass,exists,2026-06-15 10:23:11
+data\processed\feature_names_with_finbert.csv,pass,rows=345,2026-06-15 10:23:11
+data\processed\feature_labels_y.csv,pass,rows=32628,2026-06-15 10:23:11
+models\best_model_with_finbert.pkl,pass,exists,2026-06-15 10:23:11
+outputs\results\model_comparison_with_finbert.csv,pass,exists,2026-06-15 10:23:11
+import shap,pass,version=0.52.0,2026-06-15 10:23:12

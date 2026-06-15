@@ -1,0 +1,21 @@
+﻿check_name,actual,expected,status,details
+expected_stock_year_coverage,32628,32628,pass,
+model_universe_companies,5438,5438,pass,
+unique_stock_year_key,0,0,pass,
+positive_labels_have_evidence,0,0,pass,
+label_year_range,"2019,2020,2021,2022,2023,2024","2019,2020,2021,2022,2023,2024",pass,
+full_risk_announcement_rows_used,1638,,info,
+positive_label_rows,849,,info,
+evidence_rows,3101,,info,
+positive_negative_by_year,33,,info,label_year=2019; positive=33; negative=5405; total=5438
+positive_negative_by_year,72,,info,label_year=2020; positive=72; negative=5366; total=5438
+positive_negative_by_year,128,,info,label_year=2021; positive=128; negative=5310; total=5438
+positive_negative_by_year,144,,info,label_year=2022; positive=144; negative=5294; total=5438
+positive_negative_by_year,130,,info,label_year=2023; positive=130; negative=5308; total=5438
+positive_negative_by_year,342,,info,label_year=2024; positive=342; negative=5096; total=5438
+evidence_type_count,1274,,info,evidence_type=cninfo_positive_event
+evidence_type_count,1222,,info,evidence_type=cninfo_active_period_from_prior_announcement
+evidence_type_count,238,,info,evidence_type=current_stock_name_contains_st
+evidence_type_count,224,,info,evidence_type=cninfo_revocation
+evidence_type_count,95,,info,evidence_type=cninfo_revocation_prior_status
+evidence_type_count,48,,info,evidence_type=cninfo_risk_reference
